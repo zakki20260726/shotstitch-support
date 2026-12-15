@@ -70,3 +70,5 @@ figure.shots figcaption{width:100%;color:var(--muted);font-size:.88rem}
 .faq details>p:first-of-type::before{content:"A" counter(faq) " ";font-weight:700;color:var(--dot)}
 .faq details>ul,.faq details>ol{padding-left:2.4em}
 .note{color:var(--muted);font-size:.85rem}
+.vbar .vnav{display:flex;align-items:center;gap:8px}
+.vbar .vsep{color:var(--line)}
